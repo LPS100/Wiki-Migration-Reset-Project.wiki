@@ -19,7 +19,10 @@ Fandom is no longer a safe place for Wikis, it's instead an epicenter for an att
 - Maps. They got rid of the Interactive Maps to finally re-upload them back and somehow, they thought that it was ok to release an Interactive Map with barely any features that had to be patched up like some rushed-up Triple A Game.
   - Same with any feature, really. Makes you wonder who even tests these things.
 - Wiki Representatives. They are ltierally useless, they're supposed to help you or be like a mentor and support but... they are just There. They don't do anything, you are the one who has to interact with them, and you are better off asking for Actual support than talking with them. And yet they still suggest you to talk to a guy who will 99% of the times tell you to go to Support. :)
-- Speaking of support, they sometimes can be genuinely helpful, othertimes they will try to suggest you things that are either
+- Speaking of support, they sometimes can be genuinely helpful, sometimes they simply do not. 
+  - DragonInfo is our main Infobox for Dragons and just to get to where it's at, we had to face an Ex-Staff member and an Ex-Wiki Team member trying t force a "normaliation" of the Infobox and refusing to help with our actual issue. Because obviously an Infobox about a Dragon's important game data that must be on sight for easy access can be compared to some League of Legends' Champion Player listing basic ass information (and yes, they really did that).
+  - If you want actual Changelogs, Fandom _Developers_'s Discord is where you can get them and not the actual Fandom Discord.
+- 
 
 
 # From Fandom to Wiki.gg
