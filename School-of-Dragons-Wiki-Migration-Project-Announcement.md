@@ -42,10 +42,35 @@ This is likely your very first question - why are we explaining and announcing t
 
 Which is why we are maintaining this announcement and all of our plans away from Fandom like some secret spy shit because the last thing we want is the Wiki to be deleted and all the users be shadow-banned. As such, you will likely see this either from School of Dragons Discord or the School of Dragons Forum.
 
-# The Migration - From Fandom to Wiki.gg
+# The Migration Project
 
-# The Project
+## Original Plan
+So when we started this project, we originally wanted to move out to Miraheze because we thought that Wiki.gg - a more Game-dedicated Wiki Farm - was still under the rule of requiring an official game developer (this would be the equivalent of asking JumpStart permission for a Wiki in Wiki.gg) and... we did! There is a Wiki in Miraheze right now for School of Dragons. Though not too long after, Miraheze received a massive Database error and we found out that Wiki.gg _no longer_ needs the official Dev requirement.
 
-## Phase 1
+## Current Situation
+Right now, as we speak, the new Wiki is undergoing Migration from Fandom to Wiki.gg, the Staff at Wiki.gg are currently importing the Wiki and there is no ETA of when will it be done.
 
+# Project Phase
+The Project has three phases - Migration > Overhault > Public Release & Aftermatch. The reason for the Phases is because the Migration isn't just a Migration, it's a brand-new start, a reset button if you will - the Wiki will be revamped with clean-ups and hopefully more complete than the Fandom's.
 
+## Phase 1 - Migration
+Currently, it's on this Phase with no ETA. The Wiki is undergoing/waiting for migration through importing the current Wiki into the newer one done by the Wiki.gg Staff. Because of the migration, this likely means the Wiki should not be edited in the meantime. 
+
+With Snoggletog Event coming up, we request everybody to archive as much information as possible, get all the information and necessary screenshots, you name it, so once the Wiki is set, the Snoggletog 2022 Page will be created.
+
+## Phase 2 - Overhalt
+After its migration is completed, a massive overhault will ensue. The overhault composses in:
+1. Checking every existint page for its current state.
+2. Move all the unused and removed content to a dedicated Unused Content page.
+3. Delete unnecessary pages and merge those that no longer are needed.
+4. Rewrite all the Dragon, Location, Characters, Quests, Expansions, and Event pages to be according to the Standards.
+5. Rewrite all the Minigame pages to accomodate both Minigame information, up-to-date information, and link to the subpages.
+6. Create pages that help both editors and players understand how to find the assets and what each asset contains.
+
+The Wiki Discord will also be revamped.
+
+## Phase 3 - Public Release & Aftermatch
+Only after the full overhault is done, we will publicly release it to the playerbase as the brand-new Wiki. The Fandom Wiki will still remain open, though I will likely either give away my Status after it's all done or will request a Wiki Deletion so the Fandom one does not overshadow the new one.
+
+# Conclusion
+This will be one major step for the Wiki and will finally allow us to do the overhault that it needed. If you have any questions feel free to ask in either the Forum post, the SoD Discord, the Wiki Discord, or write down an Issue in ths repository.
