@@ -40,7 +40,7 @@ If that is how they choose to implement new changes without any thought on the m
 # Why Announcing It Here?
 This is likely your very first question - why are we explaining and announcing the Migration here. Well... would you believe if I told you that Fandom has and **will** shadow-block people, Admins included, if they announce that they are migrating to another Wiki? As hard it is to believe, [they](https://twitter.com/BricknGaming/status/1577133784344199168), [in fact](https://libreddit.domain.glass/r/touhou/comments/5s9qjq/til_theres_2_touhou_wikis_because_the_the_older/), [do](http://awa.shoutwiki.com/wiki/Retaliation). 
 
-Which is why we are maintaining this announcement and all of our plans away from Fandom like some secret spy shit because the last thing we want is the Wiki to be deleted and all the users be shadow-banned. As such, you will likely see this either from School of Dragons Discord or the School of Dragons Forum.
+Which is why we are maintaining this announcement and all of our plans away from Fandom like some secret spy shit because the last thing we want is the Wiki to be deleted and all the users be shadow-banned. As such, you will likely see this either from School of Dragons Discord, SoD Wiki Discord, or the [School of Dragons Forum](https://forum.schoolofdragons.com/content/school-dragons-wiki-migration-project-announcement).
 
 # The Migration Project
 
