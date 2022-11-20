@@ -4,7 +4,7 @@ Before we dive in to the project, we would like to explain why are we doing this
 # A Fandom of Problems
 **Fandom**, almost everyone has heard about them. It is seen as the epicenter of all Wiki Farms, as the fancier, easier option with a more aesthetically pleasing appearance that appeals people into their universe. It's what often - if not, always - pops up as the first result when searching for a Wiki, if it doesn't exist, then it's often used as the go-to option for creating a new Wiki. In spite of being in Fandom since December 2014 and holding a special place in my heart, what made Fandom welcoming and my choice to continue the dedicated project of making a massive Wiki for School of Dragons has now gone to waste over the multitude of changes and... horrid behavior they've been doing along the years.
 
-Fandom is no longer a safe place for Wikis, it's instead an epicenter for an attempt at achieving this perfect balance between "professionalism" and capitalism. Popular Wikis such as Wookipedia are merely seen as cash cow icons used for their attention seeking needs as opposed to a fans-dedicated project of archiving and grouping all the information of the content in question. Customization is misleading told as being "open" when in reality, you cannot edit something as simple as the top sidebar with CSS or the overall layout. But that is not the only reasons why we are doing this, for years, we have been seeing Fandom undoing through major changes that often nullify certain features and/or hinder them.
+Fandom is no longer a safe place for Wikis, it's instead an epicenter for an attempt at achieving this perfect balance between "professionalism" and capitalism. Popular Wikis such as Wookipedia are merely seen as cash cow icons used for their attention seeking needs as opposed to a fan-dedicated project of archiving and grouping all the information of the content in question. Customization is misleading told as being "open" when in reality, you cannot edit something as simple as the top sidebar with CSS or the overall layout. But that is not the only reasons why we are doing this, for years, we have been seeing Fandom underdoing through major changes that often nullify certain features and/or hinder them.
 
 ## The Many Problems of Fandom
 - The UCP update and the Theme change resulted in the layout becoming not only confusing to normal users because everything is all packed up in a box for the sake of Sleekness™, but non-logged in users are a lot more restricted from accessing the important points of the Wiki such as Recent Changes and the Media all in favor of forcing users to use the Special:Community page.
@@ -22,7 +22,7 @@ Fandom is no longer a safe place for Wikis, it's instead an epicenter for an att
 - Speaking of support, they sometimes can be genuinely helpful, sometimes they simply do not. 
   - DragonInfo is our main Infobox for Dragons and just to get to where it's at, we had to face an Ex-Staff member and an Ex-Wiki Team member trying t force a "normaliation" of the Infobox and refusing to help with our actual issue. Because obviously an Infobox about a Dragon's important game data that must be on sight for easy access can be compared to some League of Legends' Champion Player listing basic ass information (and yes, they really did that).
   - If you want actual Changelogs, Fandom _Developers_'s Discord is where you can get them and not the actual Fandom Discord.
-- 
+- The Theme Editor.
 
 
 # From Fandom to Wiki.gg
