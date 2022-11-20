@@ -1,4 +1,4 @@
-Hello, this is the Admin and Bureaucrat of the DreamWorks School of Dragons Wiki with an announcement that may be surprising to some and welcoming to others - one that's going to be a major change. We are announcing a Wiki Migration, a migration from one Wiki Farm to another in hopes of not only starting anew, but to also escape from Fandom's dependency.
+Hello, this is the Admin and Bureaucrat of the DreamWorks School of Dragons Wiki with an announcement that may be surprising to some and welcoming to others - one that's going to be a major change. We are announcing a Wiki Migration, a migration from one Wiki Farm - a Wiki Farm is where Wikis are hosted to put it short - to another in hopes of not only starting anew, but to also escape from Fandom's dependency.
 Before we dive in to the project, we would like to explain why are we doing this and what lead us to do this.
 
 # A Fandom of Problems
