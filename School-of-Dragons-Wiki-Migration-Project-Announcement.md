@@ -54,9 +54,10 @@ Right now, as we speak, the new Wiki is undergoing Migration from Fandom to Wiki
 The Project has three phases - Migration > Overhault > Public Release & Aftermatch. The reason for the Phases is because the Migration isn't just a Migration, it's a brand-new start, a reset button if you will - the Wiki will be revamped with clean-ups and hopefully more complete than the Fandom's.
 
 ## Phase 1 - Migration
-Currently, it's on this Phase with no ETA. The Wiki is undergoing/waiting for migration through importing the current Wiki into the newer one done by the Wiki.gg Staff. Because of the migration, this likely means the Wiki should not be edited in the meantime. 
+**PHASE HAS BEEN COMPLETE**
+The Wiki has been migrated to Wiki.gg, currently only me and the Wiki.gg can login to see it.
 
-With Snoggletog Event coming up, we request everybody to archive as much information as possible, get all the information and necessary screenshots, you name it, so once the Wiki is set, the Snoggletog 2022 Page will be created.
+With Snoggletog Event coming up, we request everybody to archive as much information as possible, get all the information and necessary screenshots, you name it, the Snoggletog 2022 Page will be created on the Wiki.gg version.
 
 ## Phase 2 - Overhalt
 After its migration is completed, a massive overhault will ensue. The overhault composses in:
@@ -67,7 +68,7 @@ After its migration is completed, a massive overhault will ensue. The overhault 
 5. Rewrite all the Minigame pages to accomodate both Minigame information, up-to-date information, and link to the subpages.
 6. Create pages that help both editors and players understand how to find the assets and what each asset contains.
 
-The Wiki Discord will also be revamped.
+And much more. The Wiki Discord will also be revamped.
 
 ## Phase 3 - Public Release & Aftermatch
 Only after the full overhault is done, we will publicly release it to the playerbase as the brand-new Wiki. The Fandom Wiki will still remain open, though I will likely either give away my Status after it's all done or will request a Wiki Deletion so the Fandom one does not overshadow the new one.
