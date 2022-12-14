@@ -42,6 +42,8 @@ This is likely your very first question - why are we explaining and announcing t
 
 Which is why we are maintaining this announcement and all of our plans away from Fandom like some secret spy shit because the last thing we want is the Wiki to be deleted and all the users be shadow-banned. As such, you will likely see this either from School of Dragons Discord, SoD Wiki Discord, or the [School of Dragons Forum](https://forum.schoolofdragons.com/content/school-dragons-wiki-migration-project-announcement).
 
+I have now broken the ice and announced it on the Fandom Wiki, if anything happens to the Wiki - you now know why.
+
 # The Migration Project
 
 ## Original Plan
